@@ -1,12 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
+using Tekla.Structures;
+using Tekla.Structures.Model;
+using Tekla.Structures.Model.UI;
 
 namespace PVP_Statyron
 {
@@ -15,6 +11,18 @@ namespace PVP_Statyron
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            Model model = new Model();
+            if (!model.GetConnectionStatus())
+            {
+                MessageBox.Show("Tekla Structures not connected");
+                return;
+            }
+
+            MessageBox.Show("Tekla Structures connected!");
         }
     }
 }

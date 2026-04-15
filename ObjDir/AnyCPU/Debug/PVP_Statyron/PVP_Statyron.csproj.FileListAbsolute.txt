@@ -1,0 +1,10 @@
+C:\GIT\PVP_Statyron\bin\Debug\PVP_Statyron.exe.config
+C:\GIT\PVP_Statyron\bin\Debug\PVP_Statyron.exe
+C:\GIT\PVP_Statyron\bin\Debug\PVP_Statyron.pdb
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.csproj.AssemblyReference.cache
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.Form1.resources
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.Properties.Resources.resources
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.csproj.GenerateResource.cache
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.csproj.CoreCompileInputs.cache
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.exe
+C:\GIT\PVP_Statyron\ObjDir\AnyCPU\Debug\PVP_Statyron\PVP_Statyron.pdb
